@@ -52,25 +52,36 @@ export const ProjectGridRow: React.FC<ProjectGridRowProps> = ({
         {showTopRule ? <div className="project-grid-row-rule-top" aria-hidden="true" /> : null}
         <div className="flex items-center justify-between gap-6 min-h-[5.5rem] md:min-h-[6.5rem] pt-5 pb-5 md:pb-6">
           <h3 className="inline-flex items-baseline tracking-tight leading-none m-0 font-sans">
-            <span className="relative inline-block">
-              <span className="text-[clamp(1.375rem,2.85vw,2rem)] font-bold">{title}</span>
-              {index ? (
-                <span
-                  className="absolute font-sans font-semibold tabular-nums text-ink leading-none"
-                  style={{
-                    fontSize: 'clamp(0.65rem, 1.1vw, 0.875rem)',
-                    top: '0.15em',
-                    left: '100%',
-                    marginLeft: '0.65em',
-                  }}
-                  aria-hidden="true"
-                >
-                  {index}
-                </span>
-              ) : null}
-            </span>
+            <span className="text-[clamp(1.375rem,2.85vw,2rem)] font-bold">{title}</span>
+            {index ? (
+              <span
+                className="self-start font-sans font-semibold tabular-nums text-ink leading-none"
+                style={{
+                  fontSize: 'clamp(0.65rem, 1.1vw, 0.875rem)',
+                  marginLeft: '0.65em',
+                  marginTop: '0.15em',
+                }}
+                aria-hidden="true"
+              >
+                {index}
+              </span>
+            ) : null}
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              aria-hidden="true"
+              className="shrink-0 text-ink ml-[0.4rem] translate-y-[0.8rem]"
+            >
+              <path
+                d="M6 18L18 6M10 6H18V14"
+                stroke="currentColor"
+                strokeWidth="1.5"
+              />
+            </svg>
             {note ? (
-              <span className="font-mono font-normal text-[clamp(0.75rem,1vw,0.875rem)] text-ink-muted ml-[2.35rem]">
+              <span className="font-mono font-normal text-[clamp(0.75rem,1vw,0.875rem)] text-ink-muted ml-4">
                 {note}
               </span>
             ) : null}
