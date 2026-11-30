@@ -4,12 +4,12 @@ import { EmptyState } from './EmptyState';
 import { ProjectGridRow } from './ProjectGridRow';
 import { HeroCircleGrid } from './HeroCircleGrid';
 import { WorkMethodSection } from './WorkMethodSection';
-import remitlyHero from '../assets/images/remitly_hero_screen_1791825528481.jpg';
-import telepianxosHero from '../assets/images/telepianxos_hero_screen_1791825545434.jpg';
-import pedidosyaHero from '../assets/images/pedidosya_hero_screen_1791825561779.jpg';
+import remitlyHero from '../assets/images/remitly-list.png';
+import telepianxosHero from '../assets/images/tlpianxos-list.png';
 import heroTexture from '../assets/images/hero-texture.jpg';
 import heroCraftBlur from '../assets/images/hero-craft-blur.jpg';
 import craftFilosofia from '../assets/images/craft-filosofia.jpg';
+import aboutPortrait from '../assets/images/about-portrait.jpg';
 
 interface HomeViewProps {
   projects: ProjectCaseStudy[];
@@ -21,7 +21,6 @@ interface HomeViewProps {
 
 const getProjectHeroSrc = (projectId: string) => {
   if (projectId === 'telepianxos') return telepianxosHero;
-  if (projectId === 'pedidos-ya') return pedidosyaHero;
   return remitlyHero;
 };
 
@@ -123,8 +122,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 key={project.id}
                 title={project.title}
                 index={project.number}
-                imageSrc={getProjectHeroSrc(project.id)}
-                imageAlt={`Miniatura ${project.title}`}
+                imageSrc={project.id === 'pedidos-ya' ? undefined : getProjectHeroSrc(project.id)}
+                imageAlt={project.id === 'pedidos-ya' ? undefined : `Miniatura ${project.title}`}
+                showThumbnail={project.id === 'pedidos-ya'}
+                toneOnHover={project.id === 'remitly' || project.id === 'telepianxos'}
                 onClick={() => onSelectProject(project.id)}
                 disabled={project.id === 'pedidos-ya'}
                 note={project.id === 'pedidos-ya' ? 'coming soon' : undefined}
@@ -159,15 +160,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div className="flex flex-col items-start">
                   <div className="about-portrait overflow-hidden shrink-0">
                     <img
-                      src=""
-                      alt=""
-                      className="hidden w-full h-full object-cover object-center"
-                      data-about-portrait
+                      src={aboutPortrait}
+                      alt="Andrés Stoehrel"
+                      className="w-full h-full object-cover object-center"
                     />
                   </div>
                   <p className="about-name-on-charcoal mb-0 mt-[44px] font-sans">Andrés Stoehrel</p>
                   <p className="about-role-on-charcoal m-0 font-mono uppercase font-normal">
-                    UX/UI &amp; Product Designer
+                    Diseñador de producto &amp; IA
                   </p>
                 </div>
               </div>

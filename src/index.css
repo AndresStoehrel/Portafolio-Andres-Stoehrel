@@ -240,10 +240,18 @@
   }
 
   .craft-banner-copy-block {
-    margin-left: auto;
-    margin-right: clamp(3.5rem, 7vw, 6rem);
-    width: 11em;
+    width: 100%;
+    max-width: 100%;
     font-size: var(--text-craft-banner);
+  }
+
+  @media (min-width: 48rem) {
+    .craft-banner-copy-block {
+      margin-left: auto;
+      margin-right: clamp(3.5rem, 7vw, 6rem);
+      width: 11em;
+      max-width: none;
+    }
   }
 
   .craft-banner-note {
@@ -389,6 +397,7 @@
   .about-quote-mark {
     font-size: var(--text-about-quote);
     line-height: 1;
+    color: var(--color-orange);
   }
 
   .about-portrait {
@@ -834,11 +843,7 @@
   }
 
   .method-learn-meta {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: flex-start;
-    gap: 0.5rem;
+    display: block;
     min-width: 0;
     text-align: left;
   }
@@ -862,16 +867,27 @@
     color: var(--color-ink-muted);
   }
 
+  .method-learn-tail {
+    display: inline-flex;
+    align-items: baseline;
+    white-space: nowrap;
+    vertical-align: baseline;
+  }
+
   .method-learn-year {
     display: inline-flex;
-    align-items: center;
+    align-items: baseline;
     gap: 0.7rem;
+    margin-left: 0.5rem;
+    white-space: nowrap;
+    vertical-align: baseline;
   }
 
   .method-learn-dot {
     width: 0.28em;
     height: 0.28em;
     flex: none;
+    align-self: center;
     background: currentColor;
   }
 

@@ -52,99 +52,8 @@ export interface ProjectCaseStudy {
 
 export const PROJECTS: ProjectCaseStudy[] = [
   {
-    id: 'remitly',
-    number: '01',
-    title: 'Remitly',
-    oneLiner: 'Mejorando la transparencia y la trazabilidad posterior al envío de dinero en Latinoamérica.',
-    behanceUrl: 'https://behance.net/andres-stoehrel/remitly',
-    heroTheme: 'orange',
-    metadata: {
-      role: 'UX/UI Designer (Investigación, Ideación y Prototipado)',
-      duration: '8 semanas (Design Thinking & Testeo de Usabilidad)',
-      platform: 'App Móvil iOS & Android (Figma Prototyping)',
-      team: 'Equipo Multidisciplinario (6 Diseñadores e Investigadores UX)',
-    },
-    problemStatement:
-      'La falta de claridad y retroalimentación tras un envío hacía que los usuarios repitieran transacciones o contactaran soporte innecesariamente, generando errores, desconfianza y sobrecarga en la atención con riesgo de perder usuarios frecuentes.',
-    metrics: [
-      {
-        value: '100%',
-        label: 'Tasa de Envío Exitoso',
-        description: 'Todos los participantes completaron el flujo de transferencia por el camino previsto en pruebas de usabilidad.',
-      },
-      {
-        value: '91%',
-        label: 'Revisión de Estado',
-        description: 'Comprensión inmediata de fechas y horarios de entrega, tipo de cambio y comisión transparente.',
-      },
-      {
-        value: '62.5%',
-        label: 'NPS de Usabilidad',
-        description: 'Promotores en la lectura del historial de transacciones y claridad de comprobantes bancarios.',
-      },
-    ],
-    insights: [
-      'Desconfianza por falta de visibilidad: Los usuarios experimentaban angustia severa al ver el saldo debitado de su cuenta sin un estado visual claro del progreso del dinero.',
-      'Sobrecarga prevenible en soporte: Gran parte de los reclamos y cancelaciones ocurrían simplemente por la ausencia de un tiempo estimado de entrega visible y garantizado.',
-      'Necesidad de confirmación preventiva: Los usuarios demandaban una pantalla de confirmación explícita con el resumen de destinatario y montos antes de comprometer fondos irreversibles.',
-    ],
-    designGoal:
-      'Diseñar una nueva funcionalidad de transparencia tras el envío, brindando trazabilidad en tiempo real sobre el estado de cada transacción para generar confianza y tranquilidad inmediata.',
-    comparison: {
-      beforeTitle: 'Flujo Antiguo: Falta de Retroalimentación Post-Envío',
-      beforeDescription: 'Pantalla estática sin feedback inmediato tras el débito, con tiempos de espera inciertos y sin detalles del destinatario accesibles.',
-      beforePainPoints: [
-        'Desconfianza sobre el paradero y destino final del dinero.',
-        'Contactos reiterados a atención al cliente por falta de aviso de demoras.',
-        'Ausencia de un comprobante de ingreso bancario descargable en 1 clic.',
-      ],
-      afterTitle: 'Flujo Rediseñado: Transparencia en Cada Transferencia',
-      afterDescription: 'Línea de tiempo de estados en vivo, resumen de conversión garantizada y comprobante oficial disponible de inmediato.',
-      afterWins: [
-        'Seguimiento en tiempo real con hitos claros (Enviado, En proceso bancario, Entregado).',
-        'Alertas preventivas y confirmación con doble verificación antes del envío.',
-        'Historial unificado con badges semánticos de estado (En progreso, Completada).',
-      ],
-    },
-    featureHighlights: [
-      {
-        id: 'rem-feat-1',
-        title: 'Seguimiento de Estado en Tiempo Real',
-        captionBold: 'Línea de tiempo transparente con hitos de avance para erradicar la incertidumbre del usuario.',
-        explanation:
-          'Implementamos un indicador progresivo que informa cuándo el dinero fue enviado, cuándo se encuentra en validación bancaria y la hora estimada de acreditación en la cuenta de destino.',
-        mockupType: 'workflow',
-        badge: 'FEATURE 01 // SEGUIMIENTO EN VIVO',
-      },
-      {
-        id: 'rem-feat-2',
-        title: 'Lista de Transacciones con Badges Semánticos',
-        captionBold: 'Historial estructurado con identificación visual inmediata del estado de cada envío.',
-        explanation:
-          'Diseñamos tarjetas limpias con metadatos de moneda, destinatario y etiquetas de estado de alto contraste que reducen el tiempo de lectura a menos de 3 segundos.',
-        mockupType: 'analytics',
-        badge: 'FEATURE 02 // HISTORIAL CLARO',
-      },
-      {
-        id: 'rem-feat-3',
-        title: 'Alertas Preventivas y Modal de Confirmación',
-        captionBold: 'Paso de verificación previa que resume destinatario, comisión y monto antes de procesar el pago.',
-        explanation:
-          'Incorporamos un modal de confirmación con doble chequeo de cuenta bancaria para evitar transferencias duplicadas o errores humanos irreversibles.',
-        mockupType: 'inspector',
-        badge: 'FEATURE 03 // CONFIRMACIÓN PREVIA',
-      },
-    ],
-    learnings: [
-      'Colaboración que impulsa el diseño: Adaptarnos a los procesos del equipo multidisciplinario e iterar sobre hallazgos existentes aceleró la entrega de soluciones centradas en el usuario.',
-      'La claridad en el feedback visual inmediato es el factor más determinante para construir confianza en productos financieros digitales.',
-    ],
-    whatToDoDifferently:
-      'Habría incorporado pruebas de usabilidad con usuarios en horarios no bancarios (fines de semana y noches) para afinar las notificaciones push cuando los bancos receptores tardan en responder.',
-  },
-  {
     id: 'telepianxos',
-    number: '02',
+    number: '01',
     title: 'TLPianxos',
     oneLiner: 'Pedir ayuda no debería ser otra tarea del formulario',
     behanceUrl: 'https://behance.net/andres-stoehrel/telepianxos',
@@ -235,6 +144,97 @@ export const PROJECTS: ProjectCaseStudy[] = [
     ],
     whatToDoDifferently:
       'Con más tiempo, pondría la ayuda en el Home, antes de cualquier trámite, no solo dentro del registro.',
+  },
+  {
+    id: 'remitly',
+    number: '02',
+    title: 'Remitly',
+    oneLiner: 'Mejorando la transparencia y la trazabilidad posterior al envío de dinero en Latinoamérica.',
+    behanceUrl: 'https://behance.net/andres-stoehrel/remitly',
+    heroTheme: 'orange',
+    metadata: {
+      role: 'UX/UI Designer (Investigación, Ideación y Prototipado)',
+      duration: '8 semanas (Design Thinking & Testeo de Usabilidad)',
+      platform: 'App Móvil iOS & Android (Figma Prototyping)',
+      team: 'Equipo Multidisciplinario (6 Diseñadores e Investigadores UX)',
+    },
+    problemStatement:
+      'La falta de claridad y retroalimentación tras un envío hacía que los usuarios repitieran transacciones o contactaran soporte innecesariamente, generando errores, desconfianza y sobrecarga en la atención con riesgo de perder usuarios frecuentes.',
+    metrics: [
+      {
+        value: '100%',
+        label: 'Tasa de Envío Exitoso',
+        description: 'Todos los participantes completaron el flujo de transferencia por el camino previsto en pruebas de usabilidad.',
+      },
+      {
+        value: '91%',
+        label: 'Revisión de Estado',
+        description: 'Comprensión inmediata de fechas y horarios de entrega, tipo de cambio y comisión transparente.',
+      },
+      {
+        value: '62.5%',
+        label: 'NPS de Usabilidad',
+        description: 'Promotores en la lectura del historial de transacciones y claridad de comprobantes bancarios.',
+      },
+    ],
+    insights: [
+      'Desconfianza por falta de visibilidad: Los usuarios experimentaban angustia severa al ver el saldo debitado de su cuenta sin un estado visual claro del progreso del dinero.',
+      'Sobrecarga prevenible en soporte: Gran parte de los reclamos y cancelaciones ocurrían simplemente por la ausencia de un tiempo estimado de entrega visible y garantizado.',
+      'Necesidad de confirmación preventiva: Los usuarios demandaban una pantalla de confirmación explícita con el resumen de destinatario y montos antes de comprometer fondos irreversibles.',
+    ],
+    designGoal:
+      'Diseñar una nueva funcionalidad de transparencia tras el envío, brindando trazabilidad en tiempo real sobre el estado de cada transacción para generar confianza y tranquilidad inmediata.',
+    comparison: {
+      beforeTitle: 'Flujo Antiguo: Falta de Retroalimentación Post-Envío',
+      beforeDescription: 'Pantalla estática sin feedback inmediato tras el débito, con tiempos de espera inciertos y sin detalles del destinatario accesibles.',
+      beforePainPoints: [
+        'Desconfianza sobre el paradero y destino final del dinero.',
+        'Contactos reiterados a atención al cliente por falta de aviso de demoras.',
+        'Ausencia de un comprobante de ingreso bancario descargable en 1 clic.',
+      ],
+      afterTitle: 'Flujo Rediseñado: Transparencia en Cada Transferencia',
+      afterDescription: 'Línea de tiempo de estados en vivo, resumen de conversión garantizada y comprobante oficial disponible de inmediato.',
+      afterWins: [
+        'Seguimiento en tiempo real con hitos claros (Enviado, En proceso bancario, Entregado).',
+        'Alertas preventivas y confirmación con doble verificación antes del envío.',
+        'Historial unificado con badges semánticos de estado (En progreso, Completada).',
+      ],
+    },
+    featureHighlights: [
+      {
+        id: 'rem-feat-1',
+        title: 'Seguimiento de Estado en Tiempo Real',
+        captionBold: 'Línea de tiempo transparente con hitos de avance para erradicar la incertidumbre del usuario.',
+        explanation:
+          'Implementamos un indicador progresivo que informa cuándo el dinero fue enviado, cuándo se encuentra en validación bancaria y la hora estimada de acreditación en la cuenta de destino.',
+        mockupType: 'workflow',
+        badge: 'FEATURE 01 // SEGUIMIENTO EN VIVO',
+      },
+      {
+        id: 'rem-feat-2',
+        title: 'Lista de Transacciones con Badges Semánticos',
+        captionBold: 'Historial estructurado con identificación visual inmediata del estado de cada envío.',
+        explanation:
+          'Diseñamos tarjetas limpias con metadatos de moneda, destinatario y etiquetas de estado de alto contraste que reducen el tiempo de lectura a menos de 3 segundos.',
+        mockupType: 'analytics',
+        badge: 'FEATURE 02 // HISTORIAL CLARO',
+      },
+      {
+        id: 'rem-feat-3',
+        title: 'Alertas Preventivas y Modal de Confirmación',
+        captionBold: 'Paso de verificación previa que resume destinatario, comisión y monto antes de procesar el pago.',
+        explanation:
+          'Incorporamos un modal de confirmación con doble chequeo de cuenta bancaria para evitar transferencias duplicadas o errores humanos irreversibles.',
+        mockupType: 'inspector',
+        badge: 'FEATURE 03 // CONFIRMACIÓN PREVIA',
+      },
+    ],
+    learnings: [
+      'Colaboración que impulsa el diseño: Adaptarnos a los procesos del equipo multidisciplinario e iterar sobre hallazgos existentes aceleró la entrega de soluciones centradas en el usuario.',
+      'La claridad en el feedback visual inmediato es el factor más determinante para construir confianza en productos financieros digitales.',
+    ],
+    whatToDoDifferently:
+      'Habría incorporado pruebas de usabilidad con usuarios en horarios no bancarios (fines de semana y noches) para afinar las notificaciones push cuando los bancos receptores tardan en responder.',
   },
   {
     id: 'pedidos-ya',

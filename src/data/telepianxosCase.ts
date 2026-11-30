@@ -1,5 +1,6 @@
 export const TELEPIANXOS_CASE = {
-  kicker: '02 // Caso de estudio',
+  kicker: '01 // proyectos',
+  heroKicker: '01 // Caso de estudio TLPianxos',
   heroTitle: 'Pedir ayuda no debería ser otra tarea del formulario',
   ficha: [
     { label: 'Rol', value: 'UX/UI designer, en la fase de testeo e iteración' },
@@ -7,10 +8,14 @@ export const TELEPIANXOS_CASE = {
     { label: 'Equipo', value: '5 diseñadores UX/UI' },
     { label: 'Estado', value: 'prototipo; no llegó a producción' },
   ] as const,
-  resumen: [
-    'Los usuarios de TLPianxos, una comunidad de apoyo para personas con Trastorno Límite de la Personalidad (TLP) no tenían claridad sobre el estado de su postulación a la comunidad hasta por 3 semanas. Diseñamos un proceso de registro más claro y una opción de ayuda inmediata.',
-    'Moderé 2 test de usabilidad, bajé la data y rediseñé las iteraciones del prototipo junto a 5 diseñadores UX/UI.',
-  ],
+  resumen: {
+    kicker: 'Resumen',
+    title: 'El reto',
+    paragraphs: [
+      'Los usuarios de TLPianxos, una comunidad de apoyo para personas con Trastorno Límite de la Personalidad (TLP) no tenían claridad sobre el estado de su postulación a la comunidad hasta por 3 semanas. Diseñamos un proceso de registro más claro y una opción de ayuda inmediata.',
+      'Moderé 2 test de usabilidad, bajé la data y rediseñé las iteraciones del prototipo junto a 5 diseñadores UX/UI.',
+    ],
+  },
   problema: {
     kicker: 'Problema',
     title: 'Una espera sin respuesta',

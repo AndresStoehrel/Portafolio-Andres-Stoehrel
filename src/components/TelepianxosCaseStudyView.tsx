@@ -111,19 +111,16 @@ export const TelepianxosCaseStudyView: React.FC<TelepianxosCaseStudyViewProps> =
               onClick={onGoBack}
               className={`${caseKicker} text-ink/80 hover:text-ink transition-colors duration-150 cursor-pointer`}
             >
-              ← Volver a case studies
+              ← Volver a casos de estudio
             </button>
             <span className={`hidden sm:inline ${caseKicker} text-ink-muted`}>{copy.kicker}</span>
           </div>
         </div>
         <div className="bg-canvas shrink-0 px-5 py-6 md:px-8 md:py-8 lg:px-10 lg:py-10">
-          <p className={`${caseKicker} text-ink-muted m-0 mb-5 md:mb-6`}>{copy.kicker}</p>
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-8">
-            <h1 className="font-sans font-medium text-balance m-0 max-w-3xl leading-[1.12] tracking-tight text-[clamp(1.75rem,3.2vw,2.65rem)]">
-              {copy.heroTitle}
-            </h1>
-            <p className={`${caseKicker} text-ink m-0 shrink-0 sm:pt-1`}>TLPianxos</p>
-          </div>
+          <p className={`${caseKicker} text-ink-muted m-0 mb-5 md:mb-6`}>{copy.heroKicker}</p>
+          <h1 className="font-sans font-medium text-balance m-0 max-w-3xl leading-[1.12] tracking-tight text-[clamp(1.75rem,3.2vw,2.65rem)]">
+            {copy.heroTitle}
+          </h1>
         </div>
         <div className="relative min-h-[min(56vw,18rem)] flex-1 lg:min-h-0">
           <img
@@ -147,8 +144,8 @@ export const TelepianxosCaseStudyView: React.FC<TelepianxosCaseStudyViewProps> =
         </div>
       </header>
 
-      <EditorialRow kicker="Resumen">
-        {copy.resumen.map((paragraph, idx) => (
+      <EditorialRow kicker={copy.resumen.kicker} title={copy.resumen.title}>
+        {copy.resumen.paragraphs.map((paragraph, idx) => (
           <Body key={paragraph.slice(0, 48)} className={idx === 0 ? 'mb-5' : ''}>
             {paragraph}
           </Body>

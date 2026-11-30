@@ -109,18 +109,26 @@ export const WorkMethodSection: React.FC = () => {
           <div className="method-learn-band">
             <hr className="method-learn-rule" />
             <ul className="method-learn-list">
-              {APRENDIZAJES.map((item) => (
+              {APRENDIZAJES.map((item) => {
+                const lastSpace = item.detail.lastIndexOf(' ');
+                const detailLead = lastSpace === -1 ? '' : item.detail.slice(0, lastSpace + 1);
+                const detailLast = lastSpace === -1 ? item.detail : item.detail.slice(lastSpace + 1);
+                return (
                 <li key={item.name} className="method-learn-item">
                   <span className="method-learn-name">{item.name}</span>
                   <span className="method-learn-meta">
-                    <span className="method-learn-detail">{item.detail}</span>
-                    <span className="method-learn-year">
-                      <span className="method-learn-dot" aria-hidden="true" />
-                      {item.year}
+                    {detailLead ? <span className="method-learn-detail">{detailLead}</span> : null}
+                    <span className="method-learn-tail">
+                      <span className="method-learn-detail">{detailLast}</span>
+                      <span className="method-learn-year">
+                        <span className="method-learn-dot" aria-hidden="true" />
+                        {item.year}
+                      </span>
                     </span>
                   </span>
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </div>
         </div>

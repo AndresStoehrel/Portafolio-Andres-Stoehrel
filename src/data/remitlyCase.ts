@@ -1,5 +1,6 @@
 export const REMITLY_CASE = {
-  kicker: '01 // Caso de estudio',
+  kicker: '02 // proyectos',
+  heroKicker: '02 // Caso de estudio Remitly',
   heroTitle:
     'Diseñando mayor certeza en la visualización del estado de la transacción post envío de dinero.',
   ficha: [
