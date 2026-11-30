@@ -113,9 +113,9 @@ export const TELEPIANXOS_CASE = {
     kicker: 'Aprendizajes',
     title: 'Lo que me llevo',
     items: [
-      'Desconfiar de la métrica que sale bien. El 100% del registro escondía el 50% de la ayuda. Ahora empiezo por la tarea de mayor riesgo, no por la de mayor éxito.',
-      'La ayuda no puede depender de un trámite. Quien está en crisis necesita verla antes de comprometerse con cualquier paso.',
-      'Una función de ayuda es una promesa operativa. Antes de prometérla, hay que saber quién la sostiene.',
+      'Analizar las métricas del test: El registro tuvo un éxito de 100%, sin embargo la llamada de ayuda tuvo las mayores fricciones. La percepción de los usuarios fue fundamental para identificar el problema que generaba mayor impacto en los usuarios.',
+      'La ayuda no puede depender de un trámite: En un contexto de salud, una funcionalidad de ayuda debe estar como primera opción. La solución la acerca, pero no la resuelve del todo. Con más tiempo analizaría ubicarla como prioridad para el usuario.',
+      'Una función de ayuda es una promesa operativa: Antes de plantearla como solución, hay que saber si se puede implementar y sostener por parte del negocio o cliente.',
     ],
   },
 } as const;

@@ -232,6 +232,10 @@ export const RemitlyCaseStudyView: React.FC<RemitlyCaseStudyViewProps> = ({
         <Body>{copy.hallazgos.close}</Body>
       </EditorialRow>
 
+      <EditorialRow kicker={copy.aprendizajes.kicker} title={copy.aprendizajes.title}>
+        <NumberedList items={copy.aprendizajes.items} />
+      </EditorialRow>
+
       <footer className="about-panel-charcoal">
         <div className={`${caseShell} layout-section-y`}>
           {(prevProjectTitle || nextProjectTitle) && (

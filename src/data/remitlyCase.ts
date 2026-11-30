@@ -85,4 +85,14 @@ export const REMITLY_CASE = {
     close:
       'La experiencia es más simple y directa que la versión anterior, sin embargo, la falta de coherencia en los textos y la presencia de botones sin función (por ser prototipo) generan dudas. Pequeños ajustes podrían mejorar la intuición del flujo, aunque no impiden cumplir con el objetivo.',
   },
+  aprendizajes: {
+    kicker: 'Aprendizajes',
+    title: 'Lo que me llevo',
+    items: [
+      'Los datos oficiales no cuentan toda la historia: Contrastar los datos oficiales con reseñas e insights de entrevistas cambió el foco del proyecto. La interpretación de los datos fue clave, el problema visible puede ser generado por incidencias previas que arrastran una mala experiencia en los usuarios.',
+      'Una buena pregunta ordena la ideación: Formular el "¿Cómo podríamos…?" a partir de los insights dio dirección a las tres funcionalidades.',
+      'Con pocos participantes, los números orientan, no prueban: Con 9 a 12 personas, los resultados son señales para iterar, no una medición definitiva. Con más tiempo y otro contexto, hubiera sido importante una mejor selección de usuarios para pruebas y entrevistas.',
+      'Combinación de herramientas: La evaluación heurística detectó problemas de control y ayuda que el test no mostró, mientras que el test detectó confusiones de lenguaje que la heurística no vio. La combinación de ambas ayudó a mejorar la funcionalidad de la solución.',
+    ],
+  },
 } as const;
