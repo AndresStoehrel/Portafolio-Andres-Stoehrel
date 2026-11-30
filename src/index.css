@@ -796,13 +796,15 @@
 
   .method-learn {
     margin-top: clamp(2.75rem, 6vw, 4rem);
-    margin-left: calc(0.875rem + 0.85rem);
-    width: auto;
+    --method-learn-rail: calc(0.875rem + 0.85rem);
+    margin-left: 0;
+    width: 100%;
     max-width: 100%;
     min-width: 0;
   }
 
   .method-learn-title {
+    margin-left: var(--method-learn-rail);
     font-family: var(--font-sans);
     font-weight: 500;
     font-size: clamp(1.35rem, 2.1vw, 1.65rem);
@@ -825,7 +827,7 @@
 
   .method-learn-list {
     list-style: none;
-    margin: 1.15rem 0 0;
+    margin: 1.15rem 0 0 var(--method-learn-rail);
     padding: 0;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -892,15 +894,11 @@
   }
 
   @media (min-width: 48rem) {
-    .method-learn {
-      width: fit-content;
-      max-width: min(100%, 36rem);
-    }
-
     .method-learn-list {
-      grid-template-columns: max-content max-content;
-      column-gap: 1.75rem;
+      grid-template-columns: max-content minmax(0, max-content);
+      column-gap: clamp(2.5rem, 4vw, 3.5rem);
       width: max-content;
+      max-width: 100%;
     }
 
     .method-learn-item {
@@ -909,6 +907,10 @@
       grid-column: 1 / -1;
       align-items: baseline;
       gap: 0;
+    }
+
+    .method-learn-meta {
+      padding-left: 2rem;
     }
   }
 }

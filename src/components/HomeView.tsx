@@ -238,7 +238,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       >
         <div>
           <h2 className="type-display text-white mb-12 md:mb-16 text-balance max-w-5xl">
-            Creemos experiencias de alto impacto
+            Creemos experiencias que generen impacto.
           </h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-end mb-16 md:mb-24">
