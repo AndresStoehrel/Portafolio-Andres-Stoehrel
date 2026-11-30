@@ -105,7 +105,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <span className="section-title-display">Casos de estudio</span>
           </h2>
           <span className="type-kicker text-ink-muted shrink-0">
-            {isEmpty ? '0 proyectos' : `${projects.length} casos`}
+            {isEmpty ? '0 proyectos' : '01 // Proyectos'}
           </span>
         </div>
 
@@ -256,9 +256,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="lg:col-span-4 grid grid-cols-2 gap-3 md:gap-4">
               {[
                 { value: '8+', label: 'Años experiencia' },
-                { value: '100%', label: 'User-centered' },
+                { value: '100%', label: 'Centrado en el usuario' },
                 { value: 'USACH', label: 'Diplomado UX/UI' },
-                { value: 'FIGMA', label: 'Prototipado hi-fi', invert: true },
+                { value: 'IA', label: 'Flujos agénticos', invert: true },
               ].map((stat) => (
                 <div
                   key={stat.label}
