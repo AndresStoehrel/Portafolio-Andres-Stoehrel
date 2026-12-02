@@ -49,7 +49,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
             <div className="hero-craft-row mt-[var(--space-section-y)] flex w-max max-w-full items-stretch">
               <span className="about-tag-on-sage type-kicker font-normal inline-block">
-                Craft humana x apalancamiento agente
+                Craft humano x
+                <br className="md:hidden" /> escala agéntica
               </span>
               <span className="hero-craft-texture" aria-hidden="true">
                 <img src={heroCraftBlur} alt="" />
@@ -84,8 +85,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   La IA facilita el proceso, pero el criterio es lo que genera el CRAFT.
                 </p>
                 <p className="craft-banner-note">
-                  La IA sin criterio no genera nada bueno, el conocimiento es lo que diferencia una buena
-                  solución de un resultado genérico.
+                  La IA abre las posibilidades creativas, pero solo el criterio de diseño permite
+                  convertirlas en soluciones relevantes y funcionales.
                 </p>
               </div>
             </div>
@@ -99,13 +100,23 @@ export const HomeView: React.FC<HomeViewProps> = ({
         className="w-full bg-canvas border-t border-ink/20"
         style={{ paddingBottom: 'var(--space-section-y)' }}
       >
-        <div className="work-section-head mx-auto flex items-end justify-between gap-6">
-          <h2 className="section-index section-index-loose min-w-0 text-ink">
+        <div className="work-section-head mx-auto flex items-start justify-between gap-4 md:items-end md:gap-6">
+          <h2 className="section-index section-index-loose min-w-0 flex-1 text-ink">
             <span className="section-index-num">01</span>
             <span className="section-title-display">Casos de estudio</span>
           </h2>
-          <span className="type-kicker text-ink-muted shrink-0">
-            {isEmpty ? '0 proyectos' : '01 // Proyectos'}
+          <span className="work-kicker type-kicker text-ink-muted shrink-0">
+            {isEmpty ? (
+              '0 proyectos'
+            ) : (
+              <>
+                <span>01</span>
+                <span className="work-kicker-sep" aria-hidden="true">
+                  {' // '}
+                </span>
+                <span>Proyectos</span>
+              </>
+            )}
           </span>
         </div>
 
@@ -210,7 +221,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             <div className="about-tags flex flex-wrap gap-2 md:gap-3">
-              {['UX Research', 'UI & Prototipado', 'Sistemas de Diseño', 'Agile / Scrum'].map(
+              {['UX Research', 'UI & Prototipado', 'Sistemas de Diseño', 'Agile / Scrum', 'Agentes IA'].map(
                 (tag) => (
                   <span key={tag} className="about-tag-on-sage type-kicker font-normal inline-block">
                     {tag}
@@ -250,12 +261,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
               >
                 andres.stoehrel@gmail.com
               </a>
-              <p className="type-kicker text-white/70 mt-4 normal-case">Teléfono: +56 9 2390 953</p>
+              <p className="type-kicker text-white/70 mt-4 normal-case">Teléfono: +569 92390953</p>
             </div>
 
             <div className="lg:col-span-4 grid grid-cols-2 gap-3 md:gap-4">
               {[
-                { value: '8+', label: 'Años experiencia' },
+                { value: 'Producto', label: 'Diseño con intención' },
                 { value: '100%', label: 'Centrado en el usuario' },
                 { value: 'USACH', label: 'Diplomado UX/UI' },
                 { value: 'IA', label: 'Flujos agénticos', invert: true },
