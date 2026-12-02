@@ -195,7 +195,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <h2 className="about-section-title-sage m-0 mb-4">Cómo empezó todo</h2>
               <div className="about-copy-cols">
                 <p className="m-0">
-                  Desde niño me interesaba mucho lo relacionado con el diseño…aunque aún no lo sabía. Dibujaba
+                  Desde niño me interesaba mucho lo relacionado con el diseño, aunque aún no lo sabía. Dibujaba
                   carátulas de discos, pintaba y armaba tanques a escala y hacía maquetas para presentarlos.
                 </p>
                 <p className="m-0">
